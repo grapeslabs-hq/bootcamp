@@ -1,0 +1,16 @@
+{
+  "id": "claude",
+  "order": 1,
+  "name": "Claude Mastery",
+  "shortName": "Claude Mastery",
+  "mark": "✳︎",
+  "themeColor": "#C96442",
+  "background": "#F7F5EF",
+  "tagline": "Master Claude Code, the Claude apps, Claude platform architecture and every Claude certification.",
+  "summary": "Claude Code, the Claude apps, the API and agents, from first prompt to architect level, with full preparation for all four Claude certifications.",
+  "topics": ["Claude Code", "Claude API", "Agents & MCP", "4 certifications"],
+  "intro": "Your path to mastering Claude Code, the Claude apps, platform architecture and every Claude certification.",
+  "certsIntro": "Four proctored Claude certifications (delivered via Pearson, Credly badge, valid 12 months; currently for Claude Partner Network members). Each lesson is tagged to the exam domains it prepares you for.",
+  "aboutNote": "Claude evolves quickly: verify flags, prices and limits against the official docs (code.claude.com/docs, platform.claude.com/docs) and exam guides on Anthropic's Partner Academy.",
+  "certTagPatterns": { "CCAR-F": "^[1-5]\\.[1-7]$" }
+}

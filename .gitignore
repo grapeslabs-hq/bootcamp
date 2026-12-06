@@ -1,0 +1,15 @@
+# secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# local data and build output (npm run build -> dist/; the server's DATA_DIR defaults to data/)
+data/
+node_modules/
+dist/
+build/
+coverage/
+.DS_Store
+
+# exam guide texts kept locally as authoring references, not redistributed
+courses/*/exams/_*.txt

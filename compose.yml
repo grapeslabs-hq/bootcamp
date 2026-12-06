@@ -1,0 +1,17 @@
+# Bootcamp with Docker Compose: cp .env.example .env, set SESSION_SECRET and PUBLIC_URL, then docker compose up -d.
+services:
+  bootcamp:
+    # The published image. To build from this checkout instead: docker compose up -d --build
+    image: ghcr.io/grapeslabs-hq/bootcamp:latest
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      PORT: 8080 # inside the container; PORT in .env only picks the port on your machine (below)
+    ports:
+      - "${PORT:-8080}:8080"
+    volumes:
+      - bootcamp-data:/data
+
+volumes:
+  bootcamp-data:

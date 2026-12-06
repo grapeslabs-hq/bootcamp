@@ -1,0 +1,30 @@
+{
+  "name": "bootcamp",
+  "version": "1.0.0",
+  "description": "Self-hosted course platform: in-depth courses with lessons, quizzes, spaced-repetition flashcards and timed mock exams, with each person's progress synced across devices.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node core/tools/validate.mjs",
+    "bias": "node core/tools/bias.mjs",
+    "build": "node core/tools/build-site.mjs dist",
+    "start": "node server/index.js",
+    "dev": "node core/tools/build-site.mjs dist && AUTH_DISABLED=1 node server/index.js",
+    "test": "node core/tools/validate.mjs && node --test",
+    "e2e": "node core/tools/build-site.mjs dist && node server/tests/e2e-ui.mjs",
+    "users": "node server/users-cli.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.12.0",
+    "marked": "^18.3.0",
+    "mermaid": "^12.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
